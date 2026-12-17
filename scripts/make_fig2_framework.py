@@ -153,12 +153,12 @@ for i in range(n - 1):
 bx0 = xs[0] + (cw - tile_w) / 2
 bx1 = xs[3] + (cw + tile_w) / 2
 fig.patches.append(Rectangle((bx0, 0.03), bx1 - bx0, 0.085, transform=fig.transFigure, figure=fig,
-                             fc="#EEF0F6", ec=NAVY, lw=0.6))
-icon_in("shield", (bx0 + 0.016) * W, 0.0725 * H, 7.5, NAVY)
-fig.text(bx0 + 0.032, 0.0725, "Trust layer", fontsize=6.6, fontweight="bold", color=NAVY, va="center")
+                             fc="none", ec="#9A9A9A", lw=0.5))
+icon_in("shield", (bx0 + 0.016) * W, 0.0725 * H, 7.5, INK)
+fig.text(bx0 + 0.032, 0.0725, "Trust layer", fontsize=6.6, fontweight="bold", color=INK, va="center")
 fig.text(bx0 + 0.11, 0.0725,
          "explanations tested on planted effects   •   placebo sites and random graphs   •   uncertainty bands",
-         fontsize=6, color=NAVY, va="center")
+         fontsize=6, color="#444444", va="center")
 
 fig.savefig(os.path.join(OUT, "fig2_framework.pdf"))
 fig.savefig(os.path.join(OUT, "fig2_framework.png"), dpi=300)
