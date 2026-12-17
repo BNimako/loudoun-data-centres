@@ -1,0 +1,14 @@
+measure,value,unit,source
+Buildings in data centre use (as of 1 July 2025),223,buildings,"Loudoun County GIS, Land Use Existing Structures"
+Buildings with a recorded build year,184,buildings,"Loudoun County GIS, Land Use Existing Structures"
+Buildings with no recorded build year,39,buildings,"Loudoun County GIS, Land Use Existing Structures"
+Dated buildings added 2019 to mid-2025,104,buildings,"Loudoun County GIS, Land Use Existing Structures"
+Census tracts (2020) in Loudoun,75,tracts,"Loudoun County GIS, Census 2020 Tracts"
+Tracts containing at least one data centre building,20,tracts,Calculated (point in simplified tract polygon)
+Loudoun population 2020,420959,people,"Loudoun County GIS, Census 2020 Tracts"
+Residents of tracts containing a data centre (2020),103873,people,Calculated
+Share of residents in a tract with a data centre,24.7,per cent,Calculated
+Loudoun housing units 2020,142074,units,"Loudoun County GIS, Census 2020 Tracts"
+Housing units in tracts containing a data centre,35612,units,Calculated
+Data centres' share of commercial parcels,4,per cent (approx.),"Loudoun County, Data Centers, Tax Revenues and the County Budget"
+Data centres' share of general fund revenue (FY2026),38,per cent (approx.),"Loudoun County, Data Centers, Tax Revenues and the County Budget"
